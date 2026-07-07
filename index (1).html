@@ -1,0 +1,392 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Limpieza de Sillones y Tapicería a Domicilio en Quito | Cristal's Cleaning</title>
+<meta name="description" content="Limpieza de sillones, tapicería, colchones y carros a domicilio en Quito. Servicio profesional, agenda por WhatsApp. Cristal's Cleaning.">
+<meta name="keywords" content="limpieza de sillones Quito, limpieza de tapicería Quito, limpieza de colchones Quito, lavado de carros a domicilio Quito">
+<meta property="og:title" content="Cristal's Cleaning — Limpieza de sillones y tapicería a domicilio en Quito">
+<meta property="og:description" content="Limpieza profesional de sillones, colchones y carros a domicilio en Quito. Agenda por WhatsApp.">
+<meta property="og:type" content="website">
+<meta property="og:locale" content="es_EC">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Sora:wght@400;600;700;800&family=Inter:wght@400;500;600&family=JetBrains+Mono:wght@500&display=swap" rel="stylesheet">
+<style>
+  :root{
+    --ink:#12212F;
+    --deep:#0B3D62;
+    --deep-2:#0A2E4A;
+    --aqua:#2EC4E8;
+    --aqua-soft:#BDEBF7;
+    --foam:#EAF6FB;
+    --white:#FFFFFF;
+    --line: rgba(11,61,98,0.14);
+  }
+  *{box-sizing:border-box; margin:0; padding:0;}
+  html{scroll-behavior:smooth;}
+  body{
+    font-family:'Inter', sans-serif;
+    color:var(--ink);
+    background:var(--white);
+    -webkit-font-smoothing:antialiased;
+    overflow-x:hidden;
+  }
+  h1,h2,h3{font-family:'Sora', sans-serif; letter-spacing:-0.01em;}
+  .mono{font-family:'JetBrains Mono', monospace; letter-spacing:0.04em; text-transform:uppercase;}
+  a{color:inherit; text-decoration:none;}
+  .wrap{max-width:1120px; margin:0 auto; padding:0 24px;}
+
+  @media (prefers-reduced-motion: reduce){
+    *{animation-duration:0.01ms !important; animation-iteration-count:1 !important; transition-duration:0.01ms !important;}
+  }
+
+  /* ---------- NAV ---------- */
+  nav{
+    position:sticky; top:0; z-index:50;
+    background:rgba(255,255,255,0.85);
+    backdrop-filter:blur(10px);
+    border-bottom:1px solid var(--line);
+  }
+  nav .wrap{display:flex; align-items:center; justify-content:space-between; height:72px;}
+  .brand{display:flex; align-items:center; gap:10px; font-weight:800; font-size:1.15rem; color:var(--deep);}
+  .brand .dot{width:10px; height:10px; border-radius:50%; background:var(--aqua); box-shadow:0 0 0 4px var(--aqua-soft);}
+  .navlinks{display:flex; gap:32px; font-size:0.92rem; font-weight:500;}
+  .navlinks a{opacity:0.75; transition:opacity .2s;}
+  .navlinks a:hover, .navlinks a:focus-visible{opacity:1;}
+  .nav-cta{
+    background:var(--deep); color:var(--white); padding:10px 20px; border-radius:100px;
+    font-weight:600; font-size:0.9rem; display:flex; align-items:center; gap:8px;
+    transition:background .2s, transform .2s;
+  }
+  .nav-cta:hover{background:#082745; transform:translateY(-1px);}
+  @media (max-width:800px){ .navlinks{display:none;} }
+
+  /* ---------- HERO ---------- */
+  .hero{
+    position:relative;
+    padding:96px 0 120px;
+    background:linear-gradient(180deg, var(--foam) 0%, var(--white) 100%);
+    overflow:hidden;
+  }
+  .hero .wrap{position:relative; z-index:2; display:grid; grid-template-columns:1.1fr 0.9fr; gap:48px; align-items:center;}
+  @media (max-width:900px){ .hero .wrap{grid-template-columns:1fr;} .hero{padding:56px 0 80px;} }
+
+  .eyebrow{
+    display:inline-flex; align-items:center; gap:8px;
+    font-size:0.75rem; font-weight:600; color:var(--deep);
+    background:var(--aqua-soft); padding:6px 14px; border-radius:100px;
+    margin-bottom:24px;
+  }
+  .hero h1{
+    font-size:clamp(2.4rem, 5vw, 3.6rem);
+    line-height:1.05; font-weight:800; color:var(--deep-2);
+    margin-bottom:22px;
+  }
+  .hero h1 span{color:var(--aqua); position:relative; white-space:nowrap;}
+  .hero p.lead{font-size:1.15rem; color:#3B5468; max-width:480px; margin-bottom:34px; line-height:1.55;}
+  .hero-ctas{display:flex; gap:14px; flex-wrap:wrap;}
+  .btn-primary{
+    background:var(--deep); color:var(--white); padding:16px 28px; border-radius:100px;
+    font-weight:700; font-size:0.98rem; display:inline-flex; align-items:center; gap:10px;
+    box-shadow:0 8px 24px rgba(11,61,98,0.25);
+    transition:transform .2s, box-shadow .2s;
+  }
+  .btn-primary:hover{transform:translateY(-2px); box-shadow:0 12px 28px rgba(11,61,98,0.32);}
+  .btn-secondary{
+    padding:16px 24px; border-radius:100px; font-weight:600; font-size:0.98rem;
+    border:1.5px solid var(--line); color:var(--deep);
+    transition:border-color .2s, background .2s;
+  }
+  .btn-secondary:hover{border-color:var(--deep); background:var(--foam);}
+
+  /* squeegee wipe visual */
+  .wipe-stage{
+    position:relative; aspect-ratio:1/1; border-radius:28px; overflow:hidden;
+    background:#7d8b95;
+    box-shadow:0 30px 60px -20px rgba(11,61,98,0.35);
+  }
+  .wipe-dirty, .wipe-clean{position:absolute; inset:0;}
+  .wipe-dirty{
+    background:
+      repeating-linear-gradient(115deg, rgba(0,0,0,0.10) 0 2px, transparent 2px 14px),
+      linear-gradient(135deg, #8a9aa3, #5c6c76);
+    filter:saturate(0.5) contrast(1.05);
+  }
+  .wipe-clean{
+    background:linear-gradient(135deg, var(--deep) 0%, #124a76 55%, var(--aqua) 130%);
+    clip-path: polygon(0 0, 0 0, 0 100%, 0 100%);
+    animation: wipe-reveal 2.6s cubic-bezier(.65,0,.35,1) 0.4s forwards;
+  }
+  @keyframes wipe-reveal{
+    0%{ clip-path: polygon(0 0, 0 0, 0 100%, 0 100%); }
+    100%{ clip-path: polygon(0 0, 100% 0, 100% 100%, 0 100%); }
+  }
+  .squeegee{
+    position:absolute; top:0; bottom:0; width:14px; left:0;
+    background:linear-gradient(90deg, rgba(255,255,255,0) 0%, rgba(255,255,255,0.9) 50%, rgba(255,255,255,0) 100%);
+    box-shadow:0 0 24px 6px rgba(255,255,255,0.5);
+    animation: squeegee-move 2.6s cubic-bezier(.65,0,.35,1) 0.4s forwards;
+  }
+  @keyframes squeegee-move{
+    0%{ left:0%; }
+    100%{ left:100%; }
+  }
+  .wipe-label{
+    position:absolute; bottom:20px; left:20px; right:20px;
+    color:var(--white); z-index:3;
+    display:flex; justify-content:space-between; align-items:flex-end;
+  }
+  .wipe-label .tag{font-size:0.7rem; font-weight:600; background:rgba(255,255,255,0.15); backdrop-filter:blur(6px); padding:6px 12px; border-radius:100px;}
+  @media (prefers-reduced-motion: reduce){
+    .wipe-clean{clip-path: polygon(0 0, 100% 0, 100% 100%, 0 100%); animation:none;}
+    .squeegee{display:none;}
+  }
+
+  /* ---------- SERVICES ---------- */
+  .section{padding:104px 0;}
+  .section-head{max-width:620px; margin-bottom:56px;}
+  .section-head .mono{color:var(--aqua); font-size:0.78rem; font-weight:600; display:block; margin-bottom:14px;}
+  .section-head h2{font-size:clamp(1.8rem,3.4vw,2.5rem); color:var(--deep-2); font-weight:800; line-height:1.15;}
+  .section-head p{margin-top:16px; color:#4A6072; font-size:1.05rem; line-height:1.6;}
+
+  .services-grid{display:grid; grid-template-columns:repeat(3, 1fr); gap:24px;}
+  @media (max-width:860px){ .services-grid{grid-template-columns:1fr;} }
+  .service-card{
+    border:1px solid var(--line); border-radius:20px; padding:36px 28px;
+    background:var(--white); transition:transform .25s, box-shadow .25s, border-color .25s;
+    position:relative; overflow:hidden;
+  }
+  .service-card:hover{transform:translateY(-6px); box-shadow:0 20px 40px -16px rgba(11,61,98,0.2); border-color:transparent;}
+  .service-icon{
+    width:52px; height:52px; border-radius:14px; background:var(--foam);
+    display:flex; align-items:center; justify-content:center; margin-bottom:22px;
+    color:var(--deep);
+  }
+  .service-card h3{font-size:1.2rem; margin-bottom:10px; color:var(--deep-2);}
+  .service-card p{color:#516878; font-size:0.95rem; line-height:1.6; margin-bottom:16px;}
+  .service-card ul{list-style:none; font-size:0.88rem; color:#516878;}
+  .service-card li{padding-left:20px; position:relative; margin-bottom:6px;}
+  .service-card li::before{content:"✓"; position:absolute; left:0; color:var(--aqua); font-weight:700;}
+
+  /* ---------- PROCESS ---------- */
+  .process{background:var(--deep-2); color:var(--white);}
+  .process .section-head h2{color:var(--white);}
+  .process .section-head p{color:#AFC8D9;}
+  .process .section-head .mono{color:var(--aqua);}
+  .steps{display:grid; grid-template-columns:repeat(4,1fr); gap:0; position:relative;}
+  @media (max-width:860px){ .steps{grid-template-columns:1fr; gap:32px;} }
+  .step{position:relative; padding:0 24px 0 0;}
+  .step:first-child{padding-left:0;}
+  .step .num{font-family:'JetBrains Mono', monospace; font-size:0.85rem; color:var(--aqua); margin-bottom:14px; display:block;}
+  .step h3{font-size:1.05rem; margin-bottom:10px; font-weight:700;}
+  .step p{font-size:0.9rem; color:#AFC8D9; line-height:1.55;}
+  .step:not(:last-child)::after{
+    content:""; position:absolute; top:8px; right:0; width:100%; height:1px;
+    background:rgba(255,255,255,0.12); display:none;
+  }
+  @media (min-width:861px){
+    .steps::before{
+      content:""; position:absolute; top:8px; left:0; right:0; height:1px;
+      background:rgba(255,255,255,0.14); z-index:0;
+    }
+  }
+
+  /* ---------- WHY / TRUST ---------- */
+  .trust-grid{display:grid; grid-template-columns:repeat(4,1fr); gap:24px; text-align:center;}
+  @media (max-width:860px){ .trust-grid{grid-template-columns:repeat(2,1fr);} }
+  .trust-item .big{font-family:'Sora',sans-serif; font-size:2.4rem; font-weight:800; color:var(--deep);}
+  .trust-item .lbl{font-size:0.85rem; color:#516878; margin-top:6px;}
+
+  /* ---------- CTA BAND ---------- */
+  .cta-band{
+    background:linear-gradient(120deg, var(--deep) 0%, #0F5A8F 100%);
+    color:var(--white); border-radius:28px; padding:56px 48px;
+    display:flex; align-items:center; justify-content:space-between; gap:32px; flex-wrap:wrap;
+    position:relative; overflow:hidden;
+  }
+  .cta-band::after{
+    content:""; position:absolute; right:-60px; top:-60px; width:240px; height:240px;
+    border-radius:50%; background:radial-gradient(circle, rgba(46,196,232,0.35), transparent 70%);
+  }
+  .cta-band h2{font-size:1.8rem; font-weight:800; max-width:420px; position:relative; z-index:1;}
+  .cta-band .btn-primary{background:var(--white); color:var(--deep); box-shadow:none; position:relative; z-index:1;}
+  .cta-band .btn-primary:hover{background:var(--aqua-soft);}
+
+  /* ---------- FOOTER ---------- */
+  footer{background:var(--foam); padding:48px 0 32px; border-top:1px solid var(--line);}
+  footer .wrap{display:flex; justify-content:space-between; align-items:center; flex-wrap:wrap; gap:16px;}
+  footer .brand{font-size:1rem;}
+  footer p{font-size:0.85rem; color:#516878;}
+
+  /* ---------- FLOATING WHATSAPP ---------- */
+  .float-wa{
+    position:fixed; bottom:24px; right:24px; z-index:60;
+    background:#25D366; color:#fff; width:60px; height:60px; border-radius:50%;
+    display:flex; align-items:center; justify-content:center;
+    box-shadow:0 10px 24px rgba(0,0,0,0.25);
+    transition:transform .2s;
+  }
+  .float-wa:hover{transform:scale(1.08);}
+
+  /* focus visibility */
+  a:focus-visible, button:focus-visible{outline:3px solid var(--aqua); outline-offset:2px; border-radius:6px;}
+</style>
+</head>
+<body>
+
+<nav>
+  <div class="wrap">
+    <div class="brand"><span class="dot"></span>Cristal's Cleaning</div>
+    <div class="navlinks">
+      <a href="#servicios">Servicios</a>
+      <a href="#proceso">Cómo funciona</a>
+      <a href="#contacto">Contacto</a>
+    </div>
+    <a class="nav-cta" href="https://wa.me/593939072742" target="_blank" rel="noopener">
+      Agendar por WhatsApp
+    </a>
+  </div>
+</nav>
+
+<header class="hero">
+  <div class="wrap">
+    <div>
+      <span class="eyebrow">📍 Servicio a domicilio en Quito</span>
+      <h1>Tu carro, colchón o sillón, <span>como nuevo</span>, sin salir de casa.</h1>
+      <p class="lead">Limpieza de sillones, colchones, tapicería y autos a domicilio en Quito. Llegamos con el equipo, tú solo disfrutas el resultado.</p>
+      <div class="hero-ctas">
+        <a class="btn-primary" href="https://wa.me/593939072742" target="_blank" rel="noopener">
+          Agenda por WhatsApp →
+        </a>
+        <a class="btn-secondary" href="#servicios">Ver servicios</a>
+      </div>
+    </div>
+    <div class="wipe-stage" role="img" aria-label="Antes y después de una limpieza profunda">
+      <div class="wipe-dirty"></div>
+      <div class="wipe-clean"></div>
+      <div class="squeegee"></div>
+      <div class="wipe-label">
+        <span class="tag">Antes</span>
+        <span class="tag">Después</span>
+      </div>
+    </div>
+  </div>
+</header>
+
+<section class="section" id="servicios">
+  <div class="wrap">
+    <div class="section-head">
+      <span class="mono">Servicios</span>
+      <h2>Tres especialidades, un mismo estándar de limpieza.</h2>
+      <p>Cada servicio se hace en tu domicilio con productos profesionales y máquinas de extracción, sin dejar humedad ni malos olores.</p>
+    </div>
+    <div class="services-grid">
+      <div class="service-card">
+        <div class="service-icon">
+          <svg width="26" height="26" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><path d="M3 13l1.5-4.5A2 2 0 0 1 6.4 7h11.2a2 2 0 0 1 1.9 1.5L21 13"/><path d="M3 13h18v4a1 1 0 0 1-1 1H4a1 1 0 0 1-1-1v-4Z"/><circle cx="7.5" cy="18" r="1.2"/><circle cx="16.5" cy="18" r="1.2"/></svg>
+        </div>
+        <h3>Lavado de carros a domicilio</h3>
+        <p>Exterior, interior y detallado, en tu cochera o parqueo.</p>
+        <ul>
+          <li>Lavado exterior a mano</li>
+          <li>Aspirado e interior profundo</li>
+          <li>Llantas, rines y motor (opcional)</li>
+        </ul>
+      </div>
+      <div class="service-card">
+        <div class="service-icon">
+          <svg width="26" height="26" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><rect x="3" y="10" width="18" height="7" rx="2"/><path d="M3 17v2M21 17v2M5 10V8a2 2 0 0 1 2-2h10a2 2 0 0 1 2 2v2"/></svg>
+        </div>
+        <h3>Colchones</h3>
+        <p>Extracción profunda de ácaros, manchas y olores.</p>
+        <ul>
+          <li>Aspirado con extracción de polvo</li>
+          <li>Desmanchado y desinfección</li>
+          <li>Secado rápido, listo el mismo día</li>
+        </ul>
+      </div>
+      <div class="service-card">
+        <div class="service-icon">
+          <svg width="26" height="26" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><path d="M4 18v-4a3 3 0 0 1 3-3h10a3 3 0 0 1 3 3v4"/><path d="M4 14V9a2 2 0 0 1 2-2h1M20 14V9a2 2 0 0 0-2-2h-1"/><path d="M2 18h20"/></svg>
+        </div>
+        <h3>Sillones y tapicería en Quito</h3>
+        <p>Limpieza de sillones a domicilio en Quito: renovamos el color y frescura de tu tapicería favorita.</p>
+        <ul>
+          <li>Tratamiento según tipo de tela</li>
+          <li>Eliminación de manchas y olores</li>
+          <li>Protector antimanchas (opcional)</li>
+        </ul>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section class="section process" id="proceso">
+  <div class="wrap">
+    <div class="section-head">
+      <span class="mono">Cómo funciona</span>
+      <h2>Agendar te toma un mensaje.</h2>
+      <p>Así de simple es tener tu servicio de limpieza en la puerta de tu casa.</p>
+    </div>
+    <div class="steps">
+      <div class="step">
+        <span class="num">01</span>
+        <h3>Escríbenos por WhatsApp</h3>
+        <p>Cuéntanos qué necesitas limpiar y en qué zona estás.</p>
+      </div>
+      <div class="step">
+        <span class="num">02</span>
+        <h3>Te damos una cotización</h3>
+        <p>Precio claro antes de confirmar, sin sorpresas.</p>
+      </div>
+      <div class="step">
+        <span class="num">03</span>
+        <h3>Agendamos la visita</h3>
+        <p>Elegimos el día y hora que mejor te acomode.</p>
+      </div>
+      <div class="step">
+        <span class="num">04</span>
+        <h3>Llegamos y limpiamos</h3>
+        <p>Llevamos todo el equipo. Tú solo disfrutas el resultado.</p>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section class="section">
+  <div class="wrap">
+    <div class="trust-grid">
+      <div class="trust-item"><div class="big">100%</div><div class="lbl">A domicilio</div></div>
+      <div class="trust-item"><div class="big">3</div><div class="lbl">Especialidades</div></div>
+      <div class="trust-item"><div class="big">24h</div><div class="lbl">Respuesta rápida</div></div>
+      <div class="trust-item"><div class="big">★★★★★</div><div class="lbl">Clientes satisfechos</div></div>
+    </div>
+  </div>
+</section>
+
+<section class="section" id="contacto" style="padding-top:0;">
+  <div class="wrap">
+    <div class="cta-band">
+      <h2>¿Listo para que tu carro o sillón huelan a nuevo?</h2>
+      <a class="btn-primary" href="https://wa.me/593939072742" target="_blank" rel="noopener">
+        Escríbenos por WhatsApp →
+      </a>
+    </div>
+  </div>
+</section>
+
+<footer>
+  <div class="wrap">
+    <div class="brand"><span class="dot"></span>Cristal's Cleaning</div>
+    <p>Limpieza a domicilio en Quito · Carros · Colchones · Sillones y tapicería</p>
+  </div>
+</footer>
+
+<a class="float-wa" href="https://wa.me/593939072742" target="_blank" rel="noopener" aria-label="Escribir por WhatsApp">
+  <svg width="30" height="30" viewBox="0 0 24 24" fill="white"><path d="M17.472 14.382c-.297-.149-1.758-.867-2.03-.967-.273-.099-.471-.148-.67.15-.197.297-.767.966-.94 1.164-.173.199-.347.223-.644.075-.297-.15-1.255-.463-2.39-1.475-.883-.788-1.48-1.761-1.653-2.059-.173-.297-.018-.458.13-.606.134-.133.298-.347.446-.52.149-.174.198-.298.298-.497.099-.198.05-.371-.025-.52-.075-.149-.669-1.612-.916-2.207-.242-.579-.487-.5-.669-.51-.173-.008-.371-.01-.57-.01-.198 0-.52.074-.792.372-.272.297-1.04 1.016-1.04 2.479 0 1.462 1.065 2.875 1.213 3.074.149.198 2.096 3.2 5.077 4.487.709.306 1.262.489 1.694.625.712.227 1.36.195 1.872.118.571-.085 1.758-.719 2.006-1.413.248-.694.248-1.289.173-1.413-.074-.124-.272-.198-.57-.347z"/><path d="M12.004 2.003c-5.514 0-9.997 4.483-9.997 9.997 0 1.762.462 3.482 1.34 4.997L2 22l5.117-1.334a9.96 9.96 0 0 0 4.887 1.28h.004c5.514 0 9.997-4.483 9.997-9.997 0-2.67-1.04-5.18-2.929-7.07a9.935 9.935 0 0 0-7.072-2.876zm0 18.17h-.003a8.16 8.16 0 0 1-4.16-1.14l-.298-.177-3.037.792.81-2.96-.194-.304a8.17 8.17 0 0 1-1.253-4.384c0-4.515 3.674-8.188 8.19-8.188a8.13 8.13 0 0 1 5.79 2.4 8.13 8.13 0 0 1 2.397 5.79c0 4.516-3.674 8.171-8.242 8.171z"/></svg>
+</a>
+
+</body>
+</html>
